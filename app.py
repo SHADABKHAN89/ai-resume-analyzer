@@ -56,7 +56,7 @@ if uploaded_file and job_desc:
 {result}
 """)
 
-# Q&A
+
 query = st.text_input("Ask about candidate")
 
 if query:
